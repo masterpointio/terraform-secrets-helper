@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.1](https://github.com/masterpointio/terraform-secrets-helper/compare/v3.0.0...v3.0.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#50](https://github.com/masterpointio/terraform-secrets-helper/issues/50)) ([384f8b9](https://github.com/masterpointio/terraform-secrets-helper/commit/384f8b97c3ae376a72e6c60bb9fa92d2efb5adaf))
+* pin GitHub Actions to commit SHAs (INT-326) ([#38](https://github.com/masterpointio/terraform-secrets-helper/issues/38)) ([604aa64](https://github.com/masterpointio/terraform-secrets-helper/commit/604aa64fd2e830c869b4968c8afdb471aa4d2008))
+
 ## [3.0.0](https://github.com/masterpointio/terraform-secrets-helper/compare/v2.0.1...v3.0.0) (2026-03-06)
 
 
